@@ -46,6 +46,9 @@
 						>
 							<span class="buy-card-label">Buy on Amazon</span>
 							<span class="buy-card-note">Ships directly to your door →</span>
+							<span class="buy-card-disclosure"
+								>As an Amazon Associate I earn from qualifying purchases.</span
+							>
 						</a>
 						<a
 							class="buy-card"
@@ -176,6 +179,14 @@
 	.buy-card-note {
 		font-size: 0.92rem;
 		color: var(--ink-soft);
+	}
+	.buy-card-disclosure {
+		margin-top: auto;
+		padding-top: 0.5rem;
+		font-size: 0.72rem;
+		line-height: 1.35;
+		font-style: italic;
+		color: color-mix(in srgb, var(--ink-soft) 80%, transparent);
 	}
 
 	/* ---- Blurbs ---- */
