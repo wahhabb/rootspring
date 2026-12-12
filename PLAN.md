@@ -9,7 +9,7 @@ A one-page preliminary site for Rootspring Press, built with SvelteKit and deplo
 | Contact     | Simple obfuscated `mailto:` email link — no backend needed                      |
 | Palette     | Cream background + forest green + warm orange/gold accent                       |
 | Book copy   | Full description from `content.md` + both endorsement blurbs                    |
-| Buy options | Amazon and local-bookstore (Ingram/Spark) presented as **equal-weight** choices |
+| Buy options | Amazon and local-bookstore (IngramSpark) presented as **equal-weight** choices |
 
 ### Stack version
 
@@ -58,7 +58,7 @@ A one-page preliminary site for Rootspring Press, built with SvelteKit and deplo
    - Both endorsement blurbs (Llewellyn Vaughan-Lee; Brian D. McLaren) styled as pull-quotes.
    - **Buy block — equal weight:** two side-by-side cards/buttons:
      - _Buy from Amazon_ → existing Amazon link.
-     - _Order from your local bookstore_ → note about asking an independent dealer to order via Ingram/Spark.
+     - _Order from your local bookstore_ → note about asking an independent dealer to order via IngramSpark.
 3. **Contact**
    - Obfuscated `info@rootspringpress.com` as a `mailto:` link (assembled so it isn't plainly scrapable).
    - Portland, OR mention.

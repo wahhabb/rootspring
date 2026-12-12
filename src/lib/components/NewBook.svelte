@@ -35,7 +35,7 @@
 						<div class="buy-card">
 							<span class="buy-card-label">Your local bookstore</span>
 							<span class="buy-card-note"
-								>Ask your independent bookseller to order it through Ingram/Spark.</span
+								>Ask your independent bookseller to order it through IngramSpark.</span
 							>
 						</div>
 						<a
@@ -56,7 +56,7 @@
 							target="_blank"
 							rel="noopener noreferrer"
 						>
-							<span class="buy-card-label">Buy from Ingram/Spark</span>
+							<span class="buy-card-label">Buy from IngramSpark</span>
 							<span class="buy-card-note">If you’re not a fan of Amazon →</span>
 						</a>
 					</div>

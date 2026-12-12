@@ -6,7 +6,7 @@ Rootspring press is a tiny, new publisher established primarily to publish the w
 
 ### _From Climate Crisis to Kinship Culture: A Hopeful, Practical Guide to What You Can Do,_ by Wahhab Baldwin
 
-You can purchase this book by asking your local, independent book dealer to order it for you (through Ingram/Spark) or directly from Amazon by [clicking here](https://www.amazon.com/Climate-Crisis-Kinship-Culture-Practical/dp/B0HMNNCP92).
+You can purchase this book by asking your local, independent book dealer to order it for you (through IngramSpark) or directly from Amazon by [clicking here](https://www.amazon.com/Climate-Crisis-Kinship-Culture-Practical/dp/B0HMNNCP92).
 
 _From Climate Crisis to Kinship Culture_ is a hopeful, practical guide for anyone who cares about the future and is tired of feeling helpless about it.
 
